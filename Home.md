@@ -63,3 +63,13 @@ h) *Set provider & repository specific values the package and serviceapi json fi
 *NOTE:  
 REST providers class contains your custom query, with specific provider settings set in the two json files.  
 You have to research the provider to the query, and setting info.  
+
+Testing  
+-------  
+Install scripts on SQL Server (in this order):
+  install_schema.sql  
+  install_data.sql  
+
+before/after running service, use this script to check lat/lng values update:
+  check_or_reset_geocode.sql	
+NOTE: you can wipe the lat/lng values with the UPDATE code that is commented out.
