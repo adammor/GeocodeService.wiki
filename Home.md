@@ -51,7 +51,7 @@ Steps to create a new service
 a) Create a new service project  
 
 In client project:  
-b) Import the RESTEL project library 
+b) Import the RESTEL project library  
 c) Right-click on client project:  
     Add > Reference (Set Referece Manager) > Solution > Projects > RestEL  
 d) Right-click on client project:  
@@ -66,7 +66,7 @@ You have to research the provider to the query, and setting info.
 
 Testing  
 -------  
-Install scripts on SQL Server (in this order):
+Install scripts on SQL Server (in this order):  
   install_schema.sql  
   install_data.sql  
 
