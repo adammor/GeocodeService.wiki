@@ -69,7 +69,8 @@ Testing
 Install scripts on SQL Server (in this order):  
   install_schema.sql  
   install_data.sql  
+NOTE: scripts DB are set to 'master'.  
 
 before/after running service, use this script to check lat/lng values update:
   check_or_reset_geocode.sql	
-NOTE: you can wipe the lat/lng values with the UPDATE code that is commented out.
+NOTE: You can wipe the lat/lng values with the UPDATE code that is commented out.
